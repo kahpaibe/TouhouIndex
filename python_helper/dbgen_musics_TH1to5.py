@@ -1186,32 +1186,305 @@ def get_db() -> OrderedDict[str, TouhouMusic]:
     # ========================================================
     th05: OrderedDict[str, TouhouMusic] = OrderedDict(
         [
-    #         # Disc 1 M Source:  + name romaji:
-    #         (
-    #             "",
-    #             TouhouMusic(
-    #                 name_romaji="",
-    #                 name_japanese="",
-    #                 name_english="",
-    #                 parent_works=[
-    #                     ("games", "Touhou 0", None),
-    #                     ("albums", "", "Disc 1 M"),
-    #                 ],
-    #             ),
-    #         ),
-    #         # Disc 2 M Source:  + name romaji:
-    #         (
-    #             "",
-    #             TouhouMusic(
-    #                 name_romaji="",
-    #                 name_japanese="",
-    #                 name_english="",
-    #                 parent_works=[
-    #                     ("games", "Touhou 0", None),
-    #                     ("albums", "", "Disc 2 M"),
-    #                 ],
-    #             ),
-    #         ),
+            # M01 Source + name en (no repetition): https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "怪綺談　～ Mystic Square",
+                TouhouMusic(
+                    name_romaji="Kaikidan ~ Mystic Square",
+                    name_japanese="怪綺談　～ Mystic Square",
+                    name_english="Bizarre Romantic Story ~ Mystic Square",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M01"),
+                    ],
+                ),
+            ),
+            # M02 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "Dream Express",
+                TouhouMusic(
+                    name_romaji="Dream Express",
+                    name_japanese="Dream Express",
+                    name_english="Dream Express",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M02"),
+                    ],
+                ),
+            ),
+            # M03 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "魔法陣　～ Magic Square",
+                TouhouMusic(
+                    name_romaji="Mahoujin ~ Magic Square",
+                    name_japanese="魔法陣　～ Magic Square",
+                    name_english="Magic Square",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M03"),
+                    ],
+                ),
+            ),
+            # M04 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "夢想時空",
+                TouhouMusic(
+                    name_romaji="Musou Jikuu",
+                    name_japanese="夢想時空",
+                    name_english="Dimension of Reverie",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M04"),
+                    ],
+                ),
+            ),
+            # M05 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "霊天　～ Spiritual Heaven",
+                TouhouMusic(
+                    name_romaji="Reiten ~ Spiritual Heaven",
+                    name_japanese="霊天　～ Spiritual Heaven",
+                    name_english="Spiritual Heaven",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M05"),
+                    ],
+                ),
+            ),
+            # M06 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "Romantic Children",
+                TouhouMusic(
+                    name_romaji="Romantic Children",
+                    name_japanese="Romantic Children",
+                    name_english="Romantic Children",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M06"),
+                    ],
+                ),
+            ),
+            # M07 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "プラスチックマインド",
+                TouhouMusic(
+                    name_romaji="Plastic Mind",
+                    name_japanese="プラスチックマインド",
+                    name_english="Plastic Mind",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M07"),
+                    ],
+                ),
+            ),
+            # M08 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "メイプルワイズ",
+                TouhouMusic(
+                    name_romaji="Maple Wise",
+                    name_japanese="メイプルワイズ",
+                    name_english="Maple Wise",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M08"),
+                    ],
+                ),
+            ),
+            # M09 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "禁断の魔法　～ Forbidden Magic",
+                TouhouMusic(
+                    name_romaji="Kindan no Mahou ~ Forbidden Magic",
+                    name_japanese="禁断の魔法　～ Forbidden Magic",
+                    name_english="Forbidden Magic",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M09"),
+                    ],
+                ),
+            ),
+            # M10 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "真紅の少女　～ Crimson Dead!!",
+                TouhouMusic(
+                    name_romaji="Shinku no Shoujo ~ Crimson Dead!!",
+                    name_japanese="真紅の少女　～ Crimson Dead!!",
+                    name_english="Crimson Maiden ~ Crimson Dead!!",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M10"),
+                    ],
+                ),
+            ),
+            # M11 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "裏切りの少女　～ Judas Kiss",
+                TouhouMusic(
+                    name_romaji="Uragiri no Shoujo ~ Judas Kiss",
+                    name_japanese="裏切りの少女　～ Judas Kiss",
+                    name_english="Treacherous Maiden ~ Judas Kiss",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M11"),
+                    ],
+                ),
+            ),
+            # M12 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "the Last Judgement",
+                TouhouMusic(
+                    name_romaji="the Last Judgement",
+                    name_japanese="the Last Judgement",
+                    name_english="the Last Judgement",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M12"),
+                    ],
+                ),
+            ),
+            # M13 Source: https://vgmdb.net/album/5810 + name romaji: me
+            (
+                "悲しき人形　～ Doll of Misery",
+                TouhouMusic(
+                    name_romaji="Kanashiki Ningyou ~ Doll of Misery",
+                    name_japanese="悲しき人形　～ Doll of Misery",
+                    name_english="Doll of Misery",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M13"),
+                    ],
+                ),
+            ),
+            # M14 Source: https://vgmdb.net/album/5810 + name romaji: me
+            (
+                "世界の果て　～ World's End",
+                TouhouMusic(
+                    name_romaji="Sekai no Hate ~ World's End",
+                    name_japanese="世界の果て　～ World's End",
+                    name_english="World's End",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M14"),
+                    ],
+                ),
+            ),
+            # M15 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "神話幻想　～ Infinite Being",
+                TouhouMusic(
+                    name_romaji="Shinwa Gensou ~ Infinite Being",
+                    name_japanese="神話幻想　～ Infinite Being",
+                    name_english="Legendary Illusion ~ Infinite Being",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M15"),
+                    ],
+                ),
+            ),
+            # M16 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "不思議の国のアリス",
+                TouhouMusic(
+                    name_romaji="Fushigi no Kuni no Alice",
+                    name_japanese="不思議の国のアリス",
+                    name_english="Alice in Wonderland",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M16"),
+                    ],
+                ),
+            ),
+            # M17 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "the Grimoire of Alice",
+                TouhouMusic(
+                    name_romaji="the Grimoire of Alice",
+                    name_japanese="the Grimoire of Alice",
+                    name_english="the Grimoire of Alice",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M17"),
+                    ],
+                ),
+            ),
+            # M18 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "神社",
+                TouhouMusic(
+                    name_romaji="Jinja",
+                    name_japanese="神社",
+                    name_english="Shinto Shrine",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M18"),
+                    ],
+                ),
+            ),
+            # M19 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "Endless",
+                TouhouMusic(
+                    name_romaji="Endless",
+                    name_japanese="Endless",
+                    name_english="Endless",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M19"),
+                    ],
+                ),
+            ),
+            # M20 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "久遠の楽園",
+                TouhouMusic(
+                    name_romaji="Kuon no Rakuen",
+                    name_japanese="久遠の楽園",
+                    name_english="Eternal Paradise",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M20"),
+                    ],
+                ),
+            ),
+            # M21 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "Mystic Dream",
+                TouhouMusic(
+                    name_romaji="Mystic Dream",
+                    name_japanese="Mystic Dream",
+                    name_english="Mystic Dream",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M21"),
+                    ],
+                ),
+            ),
+            # M22 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "魂の休らむ所",
+                TouhouMusic(
+                    name_romaji="Tamashii no Yasuramu Tokoro",
+                    name_japanese="魂の休らむ所",
+                    name_english="Soul's Resting Place",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M22"),
+                    ],
+                ),
+            ),
+            # M23 Source: https://vgmdb.net/album/5810 + name romaji: https://en.touhouwiki.net/wiki/List_by_Song/Mystic_Square
+            (
+                "Peaceful Romancer",
+                TouhouMusic(
+                    name_romaji="Peaceful Romancer",
+                    name_japanese="Peaceful Romancer",
+                    name_english="Peaceful Romancer",
+                    parent_works=[
+                        ("games", "Touhou 05", None),
+                        ("albums", "ZCDS-0008", "M23"),
+                    ],
+                ),
+            ),
         ]
     )
 

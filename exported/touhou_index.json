@@ -530,14 +530,16 @@
             "A Sacred Lot",
             "A Sacred Lot",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M01"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M01"
+                ]
             ],
             "A Sacred Lot"
         ],
@@ -545,14 +547,16 @@
             "Eien no Miko",
             "永遠の巫女",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M02"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M02"
+                ]
             ],
             "Eternal Shrine Maiden"
         ],
@@ -560,14 +564,16 @@
             "The Positive and Negative",
             "The Positive and Negative",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M03"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M03"
+                ]
             ],
             "The Positive and Negative"
         ],
@@ -575,14 +581,16 @@
             "Highly Responsive to Prayers",
             "Highly Responsive to Prayers",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M04"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M04"
+                ]
             ],
             "Highly Responsive to Prayers"
         ],
@@ -590,14 +598,16 @@
             "Touhou Kaikidan",
             "東方怪奇談",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M05"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M05"
+                ]
             ],
             "Eastern Strange Discourse"
         ],
@@ -605,14 +615,16 @@
             "Tenshi Densetsu",
             "天使伝説",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M06"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M06"
+                ]
             ],
             "Angel's Legend"
         ],
@@ -620,14 +632,16 @@
             "Oriental Magician",
             "Oriental Magician",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M07"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M07"
+                ]
             ],
             "Oriental Magician"
         ],
@@ -635,14 +649,16 @@
             "Haja no Kodachi",
             "破邪の小太刀",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M08"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M08"
+                ]
             ],
             "Blade of Banishment"
         ],
@@ -650,14 +666,16 @@
             "Makyou",
             "魔鏡",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M09"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M09"
+                ]
             ],
             "Magic Mirror"
         ],
@@ -665,14 +683,16 @@
             "the Legend of KAGE",
             "the Legend of KAGE",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M10"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M10"
+                ]
             ],
             "the Legend of KAGE"
         ],
@@ -680,14 +700,16 @@
             "Iza, taore yuku sono toki made",
             "いざ、倒れ逝くその時まで",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M11"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M11"
+                ]
             ],
             "Now, Until the Moment You Die"
         ],
@@ -695,14 +717,16 @@
             "Civilization of Magic",
             "Civilization of Magic",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M12"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M12"
+                ]
             ],
             "Civilization of Magic"
         ],
@@ -710,14 +734,16 @@
             "Seiyuu Kenshi",
             "星幽天使",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M13"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M13"
+                ]
             ],
             "Angel of a Distant Star"
         ],
@@ -725,14 +751,16 @@
             "Iris",
             "アイリス",
             [
-                "games",
-                "Touhou 01",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0011",
-                "M14"
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M14"
+                ]
             ],
             "Iris"
         ],
@@ -740,9 +768,11 @@
             "Theme of Eastern Story",
             "テーマ・オブ・イースタンストーリー",
             [
-                "albums",
-                "ZCDS-0011",
-                "M15"
+                [
+                    "albums",
+                    "ZCDS-0011",
+                    "M15"
+                ]
             ],
             "Theme of Eastern Story"
         ],
@@ -750,9 +780,11 @@
             "Kaze no Jinja",
             "風の神社",
             [
-                "games",
-                "Touhou 01",
-                null
+                [
+                    "games",
+                    "Touhou 01",
+                    null
+                ]
             ],
             "Shrine of the Wind"
         ],
@@ -760,14 +792,16 @@
             "Touhou Fuumaroku ~ Joudo Mandara",
             "東方封魔録　～ 浄土曼荼羅",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M01"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M01"
+                ]
             ],
             "Eastern Demon-Sealing Record ~ Pure Land Mandala"
         ],
@@ -775,14 +809,16 @@
             "Hakurei ~ Eastern Wind",
             "博麗　～ Eastern Wind",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M02"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M02"
+                ]
             ],
             "Hakurei ~ Eastern Wind"
         ],
@@ -790,14 +826,16 @@
             "She's in a temper!!",
             "She's in a temper!!",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M03"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M03"
+                ]
             ],
             "She's in a temper!!"
         ],
@@ -805,14 +843,16 @@
             "End of Daylight",
             "End of Daylight",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M04"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M04"
+                ]
             ],
             "End of Daylight"
         ],
@@ -820,14 +860,16 @@
             "Yami no Chikara",
             "やみのちから",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M05"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M05"
+                ]
             ],
             "Power of Darkness"
         ],
@@ -835,14 +877,16 @@
             "Genmukai",
             "幻夢界",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M06"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M06"
+                ]
             ],
             "World of Fantasies"
         ],
@@ -850,14 +894,16 @@
             "Shi wo Toshite",
             "死を賭して",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M07"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M07"
+                ]
             ],
             "Bet on Death"
         ],
@@ -865,14 +911,16 @@
             "Himorogi, Murasaki ni Moe",
             "ひもろぎ、むらさきにもえ",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M08"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M08"
+                ]
             ],
             "Himorogi, Blazing in Purple"
         ],
@@ -880,14 +928,16 @@
             "Koiiro Magic",
             "恋色マジック",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M09"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M09"
+                ]
             ],
             "Love-Colored Magic"
         ],
@@ -895,14 +945,16 @@
             "Touhou Fuumaroku ~ Yuugen Rambu",
             "東方封魔録　～ 幽幻乱舞",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M10"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M10"
+                ]
             ],
             "Eastern Demon-Sealing Record ~ Spectral Boisterous Dance"
         ],
@@ -910,14 +962,16 @@
             "Complete Darkness",
             "Complete Darkness",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M11"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M11"
+                ]
             ],
             "Complete Darkness"
         ],
@@ -925,14 +979,16 @@
             "Extra Love",
             "エキストララブ",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M12"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M12"
+                ]
             ],
             "Extra Love"
         ],
@@ -940,14 +996,16 @@
             "Sensha Musume no Miru Yume",
             "戦車むすめのみるゆめ",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M13"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M13"
+                ]
             ],
             "The Tank Girl's Dream"
         ],
@@ -955,14 +1013,16 @@
             "Toono no Mori",
             "遠野の森",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M14"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M14"
+                ]
             ],
             "Forest of Tono"
         ],
@@ -970,14 +1030,16 @@
             "Mukashibanashi Wonderland",
             "昔話わんだーらんど",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M15"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M15"
+                ]
             ],
             "Legendary Wonderland"
         ],
@@ -985,14 +1047,16 @@
             "Hakurei Jinja Keidai",
             "博麗神社境内",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M16"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M16"
+                ]
             ],
             "Hakurei Shrine Grounds"
         ],
@@ -1000,14 +1064,16 @@
             "Hi Ochite",
             "陽落ちて",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M17"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M17"
+                ]
             ],
             "Sunfall"
         ],
@@ -1015,14 +1081,16 @@
             "Fuuma Shuuen",
             "封魔終演",
             [
-                "games",
-                "Touhou 02",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0009",
-                "M18"
+                [
+                    "games",
+                    "Touhou 02",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0009",
+                    "M18"
+                ]
             ],
             "Demon-Sealing Finale"
         ],
@@ -1030,14 +1098,16 @@
             "Yume wa Jikuu wo Koete",
             "夢は時空を越えて",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M01"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M01"
+                ]
             ],
             "A Dream Transcending Space-Time"
         ],
@@ -1045,14 +1115,16 @@
             "Selection",
             "Selection",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M02"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M02"
+                ]
             ],
             "Selection"
         ],
@@ -1060,14 +1132,16 @@
             "Touhou Yourendan",
             "東方妖恋談",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M03"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M03"
+                ]
             ],
             "Eastern Mystical Love Consultation"
         ],
@@ -1075,14 +1149,16 @@
             "Reincarnation",
             "Reincarnation",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M04"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M04"
+                ]
             ],
             "Reincarnation"
         ],
@@ -1090,14 +1166,16 @@
             "Dim. Dream",
             "Dim. Dream",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M05"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M05"
+                ]
             ],
             "Dim. Dream"
         ],
@@ -1105,14 +1183,16 @@
             "Tabula rasa ~ Kuuhaku Shoujo",
             "Tabula rasa ～ 空白少女",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M06"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M06"
+                ]
             ],
             "Tabula rasa ~ The Empty Girl"
         ],
@@ -1120,14 +1200,16 @@
             "Maniacal Princess",
             "Maniacal Princess",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M07"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M07"
+                ]
             ],
             "Maniacal Princess"
         ],
@@ -1135,14 +1217,16 @@
             "Yume Shoushitsu ~ Lost Dream",
             "夢消失 ～ Lost Dream",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M08"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M08"
+                ]
             ],
             "Vanishing Dream ~ Lost Dream"
         ],
@@ -1150,14 +1234,16 @@
             "Mugen Yuugi ~ Dream War",
             "夢幻遊戯 ～ Dream War",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M09"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M09"
+                ]
             ],
             "Visionary Game ~ Dream War"
         ],
@@ -1165,14 +1251,16 @@
             "Shouri Demo",
             "勝利デモ",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M10"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M10"
+                ]
             ],
             "Victory Demonstration"
         ],
@@ -1180,14 +1268,16 @@
             "Mahou Kessen! ~ Fight it out!",
             "魔法決戦！ ～ Fight it out!",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M11"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M11"
+                ]
             ],
             "Decisive Magic Battle! ~ Fight it out!"
         ],
@@ -1195,14 +1285,16 @@
             "Hitouitsu Mahou Sekai Ron",
             "非統一魔法世界論",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M12"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M12"
+                ]
             ],
             "Disunified Field Theory of Magic"
         ],
@@ -1210,14 +1302,16 @@
             "Sailor of Time",
             "Sailor of Time",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M13"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M13"
+                ]
             ],
             "Sailor of Time"
         ],
@@ -1225,14 +1319,16 @@
             "Mahou Shouai",
             "魔法鐘愛",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M14"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M14"
+                ]
             ],
             "Adoration of Magic"
         ],
@@ -1240,14 +1336,16 @@
             "Strawberry Crisis!!",
             "Strawberry Crisis!!",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M15"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M15"
+                ]
             ],
             "Strawberry Crisis!!"
         ],
@@ -1255,14 +1353,16 @@
             "Kuon no Yume",
             "久遠の夢",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M16"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M16"
+                ]
             ],
             "Dream of Eternity"
         ],
@@ -1270,14 +1370,16 @@
             "Touhou no Aoi Sora",
             "東方の青い空",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M17"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M17"
+                ]
             ],
             "Eastern Blue Sky"
         ],
@@ -1285,14 +1387,16 @@
             "Eien no Mangetsu",
             "永遠の満月",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M18"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M18"
+                ]
             ],
             "Eternal Full Moon"
         ],
@@ -1300,14 +1404,16 @@
             "Maple Dream...",
             "Maple Dream...",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M19"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M19"
+                ]
             ],
             "Maple Dream..."
         ],
@@ -1315,14 +1421,16 @@
             "Game Over",
             "ゲームオーバー",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M20"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M20"
+                ]
             ],
             "Game Over"
         ],
@@ -1330,14 +1438,16 @@
             "Reijin no Kyuujitsu",
             "霊人の休日",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M21"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M21"
+                ]
             ],
             "Ghostly Person's Holiday"
         ],
@@ -1345,14 +1455,16 @@
             "Toki no Kaze",
             "時の風",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M22"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M22"
+                ]
             ],
             "Winds of Time"
         ],
@@ -1360,9 +1472,11 @@
             "Starbow Dream",
             "スターボウドリーム",
             [
-                "albums",
-                "ZCDS-0010",
-                "M23"
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M23"
+                ]
             ],
             "Starbow Dream"
         ],
@@ -1370,14 +1484,16 @@
             "Phantasmagoria",
             "Phantasmagoria",
             [
-                "games",
-                "Touhou 03",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0010",
-                "M24"
+                [
+                    "games",
+                    "Touhou 03",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0010",
+                    "M24"
+                ]
             ],
             "Phantasmagoria"
         ],
@@ -1385,14 +1501,16 @@
             "Gensoukyou ~ Lotus Land Story",
             "幻想郷　～ Lotus Land Story",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M01"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M01"
+                ]
             ],
             "Gensokyo ~ Lotus Land Story"
         ],
@@ -1400,14 +1518,16 @@
             "Witching Dream",
             "Witching Dream",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M02"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M02"
+                ]
             ],
             "Witching Dream"
         ],
@@ -1415,14 +1535,16 @@
             "Selene's light",
             "Selene's light",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M03"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M03"
+                ]
             ],
             "Selene's light"
         ],
@@ -1430,14 +1552,16 @@
             "Soushokusen ~ Decoration Battle",
             "装飾戦　～ Decoration Battle",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M04"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M04"
+                ]
             ],
             "Decoration Battle"
         ],
@@ -1445,14 +1569,16 @@
             "Break the Sabbath",
             "Break the Sabbath",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M05"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M05"
+                ]
             ],
             "Break the Sabbath"
         ],
@@ -1460,14 +1586,16 @@
             "Koukyoukyoku ~ Scarlet Phoneme",
             "紅響曲　～ Scarlet Phoneme",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M06"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M06"
+                ]
             ],
             "Scarlet Symphony ~ Scarlet Phoneme"
         ],
@@ -1475,14 +1603,16 @@
             "Bad Apple!!",
             "Bad Apple!!",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M07"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M07"
+                ]
             ],
             "Bad Apple!!"
         ],
@@ -1490,14 +1620,16 @@
             "Reisen ~ Perdition crisis",
             "霊戦　～ Perdition crisis",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M08"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M08"
+                ]
             ],
             "Spirit Battle ~ Perdition crisis"
         ],
@@ -1505,14 +1637,16 @@
             "Alice Maestra",
             "アリスマエステラ",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M09"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M09"
+                ]
             ],
             "Alice Maestra"
         ],
@@ -1520,14 +1654,16 @@
             "Shoujo Kisoukyoku ~ Capriccio",
             "少女綺想曲　～ Capriccio",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M10"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M10"
+                ]
             ],
             "Maiden's Capriccio"
         ],
@@ -1535,14 +1671,16 @@
             "Hoshi no Utsuwa ~ Casket of Star",
             "星の器　～ Casket of Star",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M11"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M11"
+                ]
             ],
             "Vessel of Stars ~ Casket of Star"
         ],
@@ -1550,14 +1688,16 @@
             "Lotus Love",
             "Lotus Love",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M12"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M12"
+                ]
             ],
             "Lotus Love"
         ],
@@ -1565,14 +1705,16 @@
             "Nemureru Kyoufu ~ Sleeping Terror",
             "眠れる恐怖　～ Sleeping Terror",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M13"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M13"
+                ]
             ],
             "Sleeping Terror"
         ],
@@ -1580,14 +1722,16 @@
             "Dream Land",
             "Dream Land",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M14"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M14"
+                ]
             ],
             "Dream Land"
         ],
@@ -1595,14 +1739,16 @@
             "Yuumu ~ Inanimate Dream",
             "幽夢　～ Inanimate Dream",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 1 M15"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 1 M15"
+                ]
             ],
             "Faint Dream ~ Inanimate Dream"
         ],
@@ -1610,9 +1756,11 @@
             "Kinjizaru o Enai Yuugi",
             "禁じざるをえない遊戯",
             [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M01"
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M01"
+                ]
             ],
             "The Inevitably Forbidden Game"
         ],
@@ -1620,14 +1768,16 @@
             "Meido Gensou ~ Icemilk Magic",
             "メイド幻想　～ Icemilk Magic",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M02"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M02"
+                ]
             ],
             "Illusion of a Maid ~ Icemilk Magic"
         ],
@@ -1635,14 +1785,16 @@
             "Kawaii Akuma ~ Innocence",
             "かわいい悪魔　～ Innocence",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M03"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M03"
+                ]
             ],
             "Cute Devil ~ Innocence"
         ],
@@ -1650,14 +1802,16 @@
             "Days",
             "Days",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M04"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M04"
+                ]
             ],
             "Days"
         ],
@@ -1665,14 +1819,16 @@
             "Peaceful",
             "Peaceful",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M05"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M05"
+                ]
             ],
             "Peaceful"
         ],
@@ -1680,14 +1836,16 @@
             "Arcadian Dream",
             "Arcadian Dream",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M06"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M06"
+                ]
             ],
             "Arcadian Dream"
         ],
@@ -1695,14 +1853,16 @@
             "Gensou no Juunin",
             "幻想の住人",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M07"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M07"
+                ]
             ],
             "Those Who Live in Illusions"
         ],
@@ -1710,14 +1870,16 @@
             "Lotus Road",
             "Lotus Road",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M08"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M08"
+                ]
             ],
             "Lotus Road"
         ],
@@ -1725,14 +1887,16 @@
             "Dreamy pilot",
             "Dreamy pilot",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M09"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M09"
+                ]
             ],
             "Dreamy pilot"
         ],
@@ -1740,14 +1904,16 @@
             "Incomplete Plot",
             "Incomplete Plot",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M10"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M10"
+                ]
             ],
             "Incomplete Plot"
         ],
@@ -1755,14 +1921,16 @@
             "Border Land",
             "Border Land",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M11"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M11"
+                ]
             ],
             "Border Land"
         ],
@@ -1770,14 +1938,16 @@
             "Magic Shop of Raspberry",
             "Magic Shop of Raspberry",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M12"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M12"
+                ]
             ],
             "Magic Shop of Raspberry"
         ],
@@ -1785,14 +1955,16 @@
             "Crescent Dream",
             "Crescent Dream",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M13"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M13"
+                ]
             ],
             "Crescent Dream"
         ],
@@ -1800,9 +1972,11 @@
             "Soushokusen ~ Decoration Battle (Unused Version)",
             "装飾戦　～ Decoration Battle（未使用バージョン）",
             [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M14"
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M14"
+                ]
             ],
             "Decoration Battle (Unused Version)"
         ],
@@ -1810,16 +1984,409 @@
             "Yuumu ~ Inanimate Dream (Unused Version)",
             "幽夢　～ Inanimate Dream（未使用バージョン）",
             [
-                "games",
-                "Touhou 04",
-                null
-            ],
-            [
-                "albums",
-                "ZCDS-0005~6",
-                "Disc 2 M15"
+                [
+                    "games",
+                    "Touhou 04",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0005~6",
+                    "Disc 2 M15"
+                ]
             ],
             "Faint Dream ~ Inanimate Dream (Unused Version)"
+        ],
+        [
+            "Kaikidan ~ Mystic Square",
+            "怪綺談　～ Mystic Square",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M01"
+                ]
+            ],
+            "Bizarre Romantic Story ~ Mystic Square"
+        ],
+        [
+            "Dream Express",
+            "Dream Express",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M02"
+                ]
+            ],
+            "Dream Express"
+        ],
+        [
+            "Mahoujin ~ Magic Square",
+            "魔法陣　～ Magic Square",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M03"
+                ]
+            ],
+            "Magic Square"
+        ],
+        [
+            "Musou Jikuu",
+            "夢想時空",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M04"
+                ]
+            ],
+            "Dimension of Reverie"
+        ],
+        [
+            "Reiten ~ Spiritual Heaven",
+            "霊天　～ Spiritual Heaven",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M05"
+                ]
+            ],
+            "Spiritual Heaven"
+        ],
+        [
+            "Romantic Children",
+            "Romantic Children",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M06"
+                ]
+            ],
+            "Romantic Children"
+        ],
+        [
+            "Plastic Mind",
+            "プラスチックマインド",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M07"
+                ]
+            ],
+            "Plastic Mind"
+        ],
+        [
+            "Maple Wise",
+            "メイプルワイズ",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M08"
+                ]
+            ],
+            "Maple Wise"
+        ],
+        [
+            "Kindan no Mahou ~ Forbidden Magic",
+            "禁断の魔法　～ Forbidden Magic",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M09"
+                ]
+            ],
+            "Forbidden Magic"
+        ],
+        [
+            "Shinku no Shoujo ~ Crimson Dead!!",
+            "真紅の少女　～ Crimson Dead!!",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M10"
+                ]
+            ],
+            "Crimson Maiden ~ Crimson Dead!!"
+        ],
+        [
+            "Uragiri no Shoujo ~ Judas Kiss",
+            "裏切りの少女　～ Judas Kiss",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M11"
+                ]
+            ],
+            "Treacherous Maiden ~ Judas Kiss"
+        ],
+        [
+            "the Last Judgement",
+            "the Last Judgement",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M12"
+                ]
+            ],
+            "the Last Judgement"
+        ],
+        [
+            "Kanashiki Ningyou ~ Doll of Misery",
+            "悲しき人形　～ Doll of Misery",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M13"
+                ]
+            ],
+            "Doll of Misery"
+        ],
+        [
+            "Sekai no Hate ~ World's End",
+            "世界の果て　～ World's End",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M14"
+                ]
+            ],
+            "World's End"
+        ],
+        [
+            "Shinwa Gensou ~ Infinite Being",
+            "神話幻想　～ Infinite Being",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M15"
+                ]
+            ],
+            "Legendary Illusion ~ Infinite Being"
+        ],
+        [
+            "Fushigi no Kuni no Alice",
+            "不思議の国のアリス",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M16"
+                ]
+            ],
+            "Alice in Wonderland"
+        ],
+        [
+            "the Grimoire of Alice",
+            "the Grimoire of Alice",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M17"
+                ]
+            ],
+            "the Grimoire of Alice"
+        ],
+        [
+            "Jinja",
+            "神社",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M18"
+                ]
+            ],
+            "Shinto Shrine"
+        ],
+        [
+            "Endless",
+            "Endless",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M19"
+                ]
+            ],
+            "Endless"
+        ],
+        [
+            "Kuon no Rakuen",
+            "久遠の楽園",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M20"
+                ]
+            ],
+            "Eternal Paradise"
+        ],
+        [
+            "Mystic Dream",
+            "Mystic Dream",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M21"
+                ]
+            ],
+            "Mystic Dream"
+        ],
+        [
+            "Tamashii no Yasuramu Tokoro",
+            "魂の休らむ所",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M22"
+                ]
+            ],
+            "Soul's Resting Place"
+        ],
+        [
+            "Peaceful Romancer",
+            "Peaceful Romancer",
+            [
+                [
+                    "games",
+                    "Touhou 05",
+                    null
+                ],
+                [
+                    "albums",
+                    "ZCDS-0008",
+                    "M23"
+                ]
+            ],
+            "Peaceful Romancer"
         ]
     ]
 }

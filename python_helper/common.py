@@ -26,8 +26,7 @@ class TouhouWork:
             if field_name == "parent_works":
                 # parent_works is a list of tuples, convert to list of lists
                 parent_works = getattr(self, "parent_works")
-                for parent_work in parent_works:
-                    out_list.append(parent_work)
+                out_list.append(parent_works)
             else:
                 out_list.append(getattr(self, field_name))
 
@@ -104,6 +103,29 @@ class TouhouIndex:
         out_dict["albums"] = [album.get_json() for album in self.albums.values()]
         out_dict["musics"] = [music.get_json() for music in self.musics.values()]
         return out_dict
+
+    def get_csv(self) -> str:
+        """Return a CSV representation of the index"""
+        out_str_lines: list[str] = []
+        # Games
+        for game in self.games.values():
+            game_json = game.get_json()
+            game_list = list(str(field) for field in game_json)
+            out_str_lines.append("\t".join(["game"] + game_list))
+
+        # Albums
+        for album in self.albums.values():
+            album_json = album.get_json()
+            album_list = list(str(field) for field in album_json)
+            out_str_lines.append("\t".join(["album"] + album_list))
+
+        # Musics
+        for music in self.musics.values():
+            music_json = music.get_json()
+            music_list = list(str(field) for field in music_json)
+            out_str_lines.append("\t".join(["music"] + music_list))
+
+        return "\n".join(out_str_lines)
 
 
 # ========================================================
