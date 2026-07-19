@@ -1,4 +1,4 @@
-from common import TouhouGame
+from common import TouhouGame, update_dict_check_duplicates
 from collections import OrderedDict
 
 
@@ -8,7 +8,7 @@ def get_db() -> OrderedDict[str, TouhouGame]:
     # ========================================================
     #  Main games
     # ========================================================
-    return OrderedDict(
+    main_games: OrderedDict[str, TouhouGame] = OrderedDict(
         [
             # Source: https://vgmdb.net/product/12 (name en+event: https://en.touhouwiki.net/wiki/Highly_Responsive_to_Prayers)
             (
@@ -409,6 +409,26 @@ def get_db() -> OrderedDict[str, TouhouGame]:
         ]
     )
 
+    # ========================================================
+    #  Other games
+    # ========================================================
+    other_games: OrderedDict[str, TouhouGame] = OrderedDict(
+        [
+            # Source: https://en.touhouwiki.net/wiki/Gold_Rush
+            (
+                "Gold Rush",
+                TouhouGame(
+                    name_romaji="Danmaku Amanojaku Gold Rush",
+                    name_japanese="弾幕アマノジャク ゴールドラッシュ",
+                    name_english="Gold Rush",
+                    platform="PC",
+                    release_date="2014.11.16 ()",
+                    release_event="Digital Game Expo 2014" # No event
+                ),
+            ),
+        ]
+    )
+
     # # ========================================================
     # #  Template for game categ
     # # ========================================================
@@ -428,3 +448,11 @@ def get_db() -> OrderedDict[str, TouhouGame]:
     #         ),
     #     ]
     # )
+
+    # ========================================================
+    #  Combining step
+    # ========================================================
+    out_dict: OrderedDict[str, TouhouGame] = OrderedDict()
+    update_dict_check_duplicates(out_dict, main_games)
+    update_dict_check_duplicates(out_dict, other_games)
+    return out_dict
